@@ -6,6 +6,14 @@ I'm actively looking for the right opportunity to work with a team. My strongest
 
 ## What I'm working on
 
+### [Waft](https://github.com/Today20092/waft)
+
+Send files to your own devices and the people near you, directly and privately, with no account. It runs on Windows, macOS, Linux, Android and the web, and transfers go straight between devices with end-to-end encryption. It's in pre-release at [usewaft.app](https://usewaft.app).
+
+### [school-os](https://github.com/Today20092/school-os)
+
+A free, open-source school platform: classes, grades, attendance, family messages and records in one place. Today, parents, teachers and the office juggle several tools to get through a school day. school-os puts it all behind one sign-in. It's in planning, and I'm looking for schools to [join the pilot](https://github.com/Today20092/school-os/discussions/58).
+
 ### [CleanSlate](https://github.com/Today20092/podcast-bleed-reducer)
 
 A desktop app for reducing microphone bleed in multitrack podcast recordings. Unwanted pickup from other speakers' microphones has bothered me for years in my media work. This is my attempt to make dealing with it easier.
@@ -30,7 +38,7 @@ I run Alpha Bravo Media and work in marketing and videography. I make YouTube vi
 
 I'm also interested in 80,000 Hours and effective altruism, and I'm currently taking part in an effective altruism cohort.
 
-[YouTube](https://youtube.com/@ayoubabedrabb) · [TikTok](https://tiktok.com/@ayoubabedrabbo) · [Alpha Bravo Media on Instagram](https://instagram.com/alphabravomedia)
+[Harbor](https://harbor.social/18e728d8f7e45347438d7896331ca12b85f17c2ed8691b54eadd5c13b9cfa324) · [YouTube](https://youtube.com/@ayoubabedrabb) · [TikTok](https://tiktok.com/@ayoubabedrabbo) · [Alpha Bravo Media on Instagram](https://instagram.com/alphabravomedia)
 
 ## Get in touch
 
